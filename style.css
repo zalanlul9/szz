@@ -31,3 +31,11 @@ form{
 button{
     margin: 5px;
 }
+@media (max-width: 450px) {
+    #container{
+    width: 325px;
+    }
+    img{
+    height: 7.5vh;
+}
+}
