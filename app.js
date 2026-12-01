@@ -100,12 +100,12 @@ function ellenorzes()
                     hitelesEmail = true;
                 }
                 else{
-                    document.getElementById("h1").innerHTML = "A megadott e-mail cím nem megfelelő!"
+                    document.getElementById("h1").innerHTML = "A megadott e-mail cím nem megfelelő, az e-mail címben kell lennie @-nak és .-nak.!"
                     hitelesEmail = false
                     console.log("nemokes")
                 }
                 if (x.length < 8 || x.length > 20 || vanSzam.test(x)) {
-                    document.getElementById("h1").innerHTML = "A megadott név nem megfelelő.";
+                    document.getElementById("h1").innerHTML = "A megadott név nem megfelelő, a névnek 8-20 karakter hosszúnak kell lennie és csak betűt tartalmazhat.";
                     document.getElementById("felhPont").innerHTML = "Te pontod";
                     hitelesNev = false;
                     console.log("nemokesNev")
@@ -137,4 +137,6 @@ function ujra()
     document.getElementById("ujra").style.display="none";
     jatekosPontok=0;
     gepPontok=0;
+    document.getElementById("tePont").innerHTML = jatekosPontok
+    document.getElementById("gepPont").innerHTML = gepPontok
 }
