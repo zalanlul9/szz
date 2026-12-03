@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hu">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,31 +11,78 @@
 
         <h1 id="h1">Kő - papír - olló</h1>
         <h2 id="h2"></h2>
-        <button id="ujra" onclick="ujra()" style="border: 1px black solid; border-radius: 3px; display: none; background-color:aquamarine; font-size: larger; margin: auto;">Újraindítás</button>
-        <form id="tuntesd">
+
+        <button id="ujra" onclick="ujra()" style="display:none;">
+            Újraindítás
+        </button>
+
+        <button id="vissza" onclick="vissza()" style="display:none;">
+            Vissza a menübe
+        </button>
+
+        <div id="tuntesd">
+
+            <h2>Regisztráció</h2>
+
             <label for="nev">Név:</label><br>
-            <input type="text" id="nev" name="nev"><br>
+            <input type="text" id="nev"><br>
+
             <label for="email">Email:</label><br>
-            <input type="text" id="email" name="email"><br>
-            <button type="button" onclick="ellenorzes()">Megadás</button>
-        </form>
-        <div style="display: none;" id="mutasd">
+            <input type="text" id="email"><br>
+
+            <button type="button" onclick="regisztracio()">
+                Regisztráció
+            </button>
+
+            <hr>
+
+            <h2>Bejelentkezés</h2>
+
+            <label for="belepNev">Név:</label><br>
+            <input type="text" id="belepNev"><br>
+
+            <label for="belepEmail">Email:</label><br>
+            <input type="text" id="belepEmail"><br>
+
+            <button type="button" onclick="belepes()">
+                Bejelentkezés
+            </button>
+
+            <h3 id="uzenet"></h3>
+
+        </div>
+
+        <div style="display:none;" id="mutasd">
+
             <h2 id="valassz">Válassz!</h2>
+
             <div id="valasszkepek">
                 <img id="ko" src="img/ko.png" alt="Kő kép" onclick="jatszas('ko')">
                 <img id="papir" src="img/papir.png" alt="Papír kép" onclick="jatszas('papir')">
                 <img id="ollo" src="img/ollo.png" alt="Olló kép" onclick="jatszas('ollo')">
             </div>
+
             <h2>Gép választása</h2>
-                <img src="img/ollo.png" alt="" id="gepValasztasKep">
-            <h1 id="eredmeny">Eredmény: Te nyertél!</h1>
+
+            <img src="img/ollo.png" alt="" id="gepValasztasKep">
+
+            <h1 id="eredmeny">Eredmény:</h1>
+
             <h3 id="felhPont">Te pontod</h3>
             <h3 class="pontok" id="tePont">0</h3>
+
             <h3>Gép pontja</h3>
             <h3 class="pontok" id="gepPont">0</h3>
-            </div>
+
+            <hr>
+
+            <h3>Összes eddigi győzelmed:</h3>
+            <h2 id="osszesNyeres">0</h2>
+
         </div>
 
-        <script src="app.js"></script>
+    </div>
+
+    <script src="app.js"></script>
 </body>
 </html>

@@ -1,8 +1,9 @@
-body{
+body {
     margin: auto;
     background-color: rgb(231, 231, 231);
 }
-#container{
+
+#container {
     background-color: white;
     margin: auto;
     width: 425px;
@@ -12,30 +13,48 @@ body{
     box-shadow: 4px 4px 8px 8px rgba(0, 187, 0, 0.5);
     margin-top: 2vh;
     padding-top: 1vh;
-    /* padding-bottom: 0.5vh; */
     color: green;
 }
-img{
+
+img {
     height: 12vh;
 }
-.pontok{
+
+.pontok {
     color: red;
     text-shadow: 1px 1px red;
 }
-#eredmeny{
-    font-size: 40px
+
+#eredmeny {
+    font-size: 40px;
 }
-form{
+
+form {
     padding: 5px;
 }
-button{
+
+button {
     margin: 5px;
+    padding: 7px;
+    border: 1px black solid;
+    border-radius: 3px;
+    background-color: aquamarine;
+    font-size: larger;
+    cursor: pointer;
 }
+
+input {
+    margin: 5px;
+    padding: 5px;
+}
+
 @media (max-width: 450px) {
-    #container{
-    width: 325px;
+
+    #container {
+        width: 325px;
     }
-    img{
-    height: 7.5vh;
-}
+
+    img {
+        height: 7.5vh;
+    }
 }
