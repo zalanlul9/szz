@@ -1,6 +1,14 @@
+//let felhasznalok = [
+//     {
+//         nev: "superadmin",
+//         email: "superadmin@admin.hu",
+//         nyeresSzam: 0
+//     }
+// ];
 let jatekosPontok = 0
 let gepPontok = 0
 let jatekosNev = " Játékos"
+//let aktualisFelhasznalo = null;
 function jatszas(elem) {
     document.getElementById('ko').style.border = "white solid 0px"
     document.getElementById('papir').style.border = "white solid 0px"
@@ -85,7 +93,7 @@ gepValasztasKep.src = `./img/${gepValasztas}.png`
 }
 let hitelesEmail = false;
 let hitelesNev = false;
-let vanSzam = /\d/;
+let csakbetu = /^[a-zA-Z]+$/;
 function ellenorzes()
             {
                 let x = document.getElementById("nev").value;
@@ -104,7 +112,7 @@ function ellenorzes()
                     hitelesEmail = false
                     console.log("nemokes")
                 }
-                if (x.length < 8 || x.length > 20 || vanSzam.test(x)) {
+                if (x.length < 8 || x.length > 20 || !csakbetu.test(x)) {
                     document.getElementById("h1").innerHTML = "A megadott név nem megfelelő, a névnek 8-20 karakter hosszúnak kell lennie és csak betűt tartalmazhat.";
                     document.getElementById("felhPont").innerHTML = "Te pontod";
                     hitelesNev = false;
